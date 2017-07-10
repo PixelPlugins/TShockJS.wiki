@@ -9,9 +9,9 @@ In the file write the following code:
 
 mkCmd("sayhi", "onSayHiCommandRun");
 
-function onSayHiCommandRun(args){
-    tellPlayer(args.player, "Hello!");
-}
+function onSayHiCommandRun(args){  
+    tellPlayer(args.player, "Hello!");  
+}  
 
 *****************************************
 ## How it works
