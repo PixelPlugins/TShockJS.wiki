@@ -14,3 +14,12 @@ function onSayHiCommandRun(args){
 }
 
 *****************************************
+## How it works
+
+The mkCmd command (note the capital C) creates a chat command.
+A chat command is something you type in the chat with a / before it to do something.
+In this example we create a command called sayhi, so that whenever someone types /sayhi in the chat, it will do something.
+How do we know what it will do? Well, the second parameter in mkCmd tells what will happen when the command is run.
+This parameter is a string, the name of the function that should be run when the command is typed.
+
+
