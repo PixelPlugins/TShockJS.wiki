@@ -21,5 +21,8 @@ A chat command is something you type in the chat with a / before it to do someth
 In this example we create a command called sayhi, so that whenever someone types /sayhi in the chat, it will do something.
 How do we know what it will do? Well, the second parameter in mkCmd tells what will happen when the command is run.
 This parameter is a string, the name of the function that should be run when the command is typed.
-
+In this case, we have defined a function called onSayHiCommandRun, and the name of the function is passed into mkCmd.
+When mkCmd calls the function when the command is typed, it passes a parameter called args.
+Args contains information about the call like the player who typed the command.
+We use the function tellPlayer to say "Hello!" to the player who typed the command by running tellPlayer(args.player, "Hello");.
 
